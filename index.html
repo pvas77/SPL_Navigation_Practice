@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SPL Nav Practice vBeta 0.1</title>
+<title>SPL Nav Practice</title>
 <meta name="description" content="Mock navigation papers for the UK SPL theory exam, each built around a task plotted on the Southern England & Wales 1:500 000 chart.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -90,7 +90,7 @@ button:disabled{opacity:.5;cursor:default}
   <div class="eyebrow">UK SPL theory · Navigation</div>
   <h1>SPL Nav Practice</h1>
   <p>Three plotted tasks on the Southern England &amp; Wales 1:500 000 chart (sheet 2171CD, Ed. 52). Each task has two 20-question papers with different wind and pressure, so the arithmetic is fresh each time. Topics follow the real paper: plotting and wind triangle, navigation technique, airspace, radio and rules, altimetry, and glide calculations.</p>
-  <p class="note">Plot the task on your own chart first and measure everything yourself. Airspace answers are drawn from the UK AIP (AIRAC Oct 2026) rather than NATS 1:500.000 so there might be small differences; Pass mark 75%; This is a prototype created with aid of AI tools and might contain errors.</p>
+  <p class="note">Plot the task on your own chart first and measure everything yourself. Airspace answers are drawn from the UK AIP (AIRAC Oct 2026) rather than a scan of the printed sheet; where your chart or current NOTAMs disagree, they win. Pass mark 75%.</p>
   <div class="cards" id="cards"></div>
 </section>
 
@@ -121,7 +121,7 @@ const EXAMS = [];
 /* ===================== EXAM 1 : Husbands Bosworth -> Gransden Lodge ===================== */
 EXAMS.push({
  id:"1", from:"Husbands Bosworth", to:"Gransden Lodge",
- plot:"Draw a straight line from the <strong>Husbands Bosworth</strong> glider site (south-west of Market Harborough) to the <strong>Gransden Lodge</strong> glider site (west of Cambourne). Measure distance (NM and km) and true track; read the variation from the nearest isogonal; note every town, water, motorway, railway, obstruction and airspace volume within about 10 km of the line.",
+ plot:"Draw a straight line from the <strong>Husbands Bosworth</strong> glider site (52°26'N 001°03'W, south-west of Market Harborough) to the <strong>Gransden Lodge</strong> glider site (52°11'N 000°07'W, west of Cambourne). Measure distance (NM and km) and true track; read the variation from the nearest isogonal; note every town, water, motorway, railway, obstruction and airspace volume within about 10 km of the line.",
  common:[["Glider","Two-seat trainer, best glide 30:1 at 50 kt; cruise 55 kt (treat IAS = TAS)"],["Elevations","Husbands Bosworth 505 ft AMSL · Gransden Lodge 254 ft AMSL (chart figures)"],["Variation","1°E"],["Tolerances","Distance ±2 NM, track ±3°, heights ±100 ft"]],
  versions:{
  a:{ data:[["Wind","090°(T) / 15 kt at all heights"],["Pressure","QNH 995 hPa everywhere (30 ft per hPa)"],["Day","Saturday, mid-afternoon"]],
@@ -216,7 +216,7 @@ EXAMS.push({
 /* ===================== EXAM 2 : Nympsfield -> Bidford ===================== */
 EXAMS.push({
  id:"2", from:"Nympsfield", to:"Bidford",
- plot:"Draw a straight line from the <strong>Nympsfield</strong> glider site (on the Cotswold edge south of Stroud) to the <strong>Bidford</strong> glider site (on the River Avon between Evesham and Stratford-upon-Avon). Measure distance and true track; read the isogonal; note the escarpment, Gloucestershire airport, the spot heights and obstructions, rivers, motorways, railways and every airspace volume within about 10 km.",
+ plot:"Draw a straight line from the <strong>Nympsfield</strong> glider site (51°43'N 002°17'W, on the Cotswold edge south of Stroud) to the <strong>Bidford</strong> glider site (52°08'N 001°51'W, on the River Avon between Evesham and Stratford-upon-Avon). Measure distance and true track; read the isogonal; note the escarpment, Gloucestershire airport, the spot heights and obstructions, rivers, motorways, railways and every airspace volume within about 10 km.",
  common:[["Glider","Two-seat trainer, best glide 30:1 at 50 kt; cruise 55 kt (treat IAS = TAS)"],["Elevations","Nympsfield 700 ft AMSL · Bidford 135 ft AMSL (chart figures)"],["Variation","About 0.5°E: the 0° and 1°E isogonals bracket the route, so magnetic ≈ true"],["Tolerances","Distance ±2 NM, track ±3°, heights ±100 ft"]],
  versions:{
  a:{ data:[["Wind","300°(T) / 15 kt at all heights"],["Pressure","QNH 1002 hPa everywhere (30 ft per hPa)"],["Day","Saturday, early afternoon"]],
@@ -311,7 +311,7 @@ EXAMS.push({
 /* ===================== EXAM 3 : Lasham -> Parham ===================== */
 EXAMS.push({
  id:"3", from:"Lasham", to:"Parham",
- plot:"Draw a straight line from the <strong>Lasham</strong> glider site to the <strong>Parham</strong> glider site (north of the South Downs, west of Storrington). Measure distance and true track; read the isogonal; note Alton, Oakhanger, Liphook, Midhurst, Petworth, the Rother and Arun, the obstructions, and every airspace sector boundary and base along the line.",
+ plot:"Draw a straight line from the <strong>Lasham</strong> glider site (51°11'N 001°02'W) to the <strong>Parham</strong> glider site (50°56'N 000°28'W, north of the South Downs, west of Storrington). Measure distance and true track; read the isogonal; note Alton, Oakhanger, Liphook, Midhurst, Petworth, the Rother and Arun, the obstructions, and every airspace sector boundary and base along the line.",
  common:[["Glider","Two-seat trainer, best glide 30:1 at 50 kt; cruise 55 kt (treat IAS = TAS)"],["Elevations","Lasham 618 ft AMSL · Parham 110 ft AMSL (chart figures)"],["Variation","1°E"],["Tolerances","Distance ±2 NM, track ±3°, heights ±100 ft"]],
  versions:{
  a:{ data:[["Wind","200°(T) / 15 kt at all heights"],["Pressure","QNH 1008 hPa everywhere (30 ft per hPa)"],["Day","Saturday, 1400 local; Farnborough and Odiham open"]],
